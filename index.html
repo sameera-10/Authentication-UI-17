@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auth & Cart App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <!-- Authentication Section -->
+    <div class="auth-container glass-card">
+      <h1 class="logo">✨ MyStore</h1>
+      <div class="tabs">
+        <button id="login-tab" class="active">Login</button>
+        <button id="register-tab">Register</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" class="form active">
+        <input type="email" id="login-email" placeholder="Email" required>
+        <input type="password" id="login-password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+
+      <!-- Register Form -->
+      <form id="register-form" class="form">
+        <input type="text" id="register-name" placeholder="Full Name" required>
+        <input type="email" id="register-email" placeholder="Email" required>
+        <input type="password" id="register-password" placeholder="Password" required>
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <!-- Shop Section -->
+    <div class="shop-container glass-card hidden">
+      <h2>🛒 Product Store</h2>
+      <div class="filters">
+        <label>Filter:</label>
+        <select id="filter-category">
+          <option value="all">All</option>
+          <option value="fashion">Fashion</option>
+          <option value="tech">Tech</option>
+          <option value="home">Home</option>
+        </select>
+      </div>
+      <div id="product-list" class="products"></div>
+
+      <h3>Your Cart</h3>
+      <ul id="cart-list"></ul>
+      <button id="clear-cart" class="danger-btn">Clear Cart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
